@@ -1,0 +1,25 @@
+.App {
+  min-height: 100vh;
+  padding-bottom: 80px;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+}
+
+.error {
+  color: #d32f2f;
+  text-align: center;
+  padding: 20px;
+}
+
+.success {
+  color: #2e7d32;
+  text-align: center;
+  padding: 20px;
+}
+
+
